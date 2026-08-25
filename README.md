@@ -1,73 +1,25 @@
 # Hi, I'm Adil Rahmanda 👋
 
-I'm an **Informatics Engineering student at Universitas Pancasila** with an interest in **Data Analytics, Data Science, and Software Development**.
+🎓 **Informatics Engineering Student** at Universitas Pancasila
 
-I have experience in **data analysis, database management, business intelligence, web development, and IT support** through internships, academic projects, and professional programs.
+I'm interested in **Data Analytics, Business Intelligence, and Web Development**.
+I have experience as a **Data Analyst, IT Helpdesk Support, and Practicum Assistant**.
 
-## 💼 Experience
+### 🛠️ Tech Stack
 
-* 📊 **Data Analyst Intern – Kementerian Keuangan**
-  Worked on data processing, validation, web crawling, database management, interactive dashboards, and workflow automation.
+**Languages:** Python · SQL · C++ · JavaScript · PHP
+**Data & BI:** Tableau · Power BI · Pentaho
+**Web:** HTML · CSS · JavaScript
+**Database:** PostgreSQL · MySQL
+**Tools:** Docker · n8n · Figma
 
-* 🖥️ **IT Helpdesk Support – PT. Surya Citra Media Tbk**
-  Provided troubleshooting support for IT software, hardware, and internet-related issues, as well as supporting live-streaming equipment.
+### 📌 Experience
 
-* 📈 **Data Analyst & Business Intelligence – Celerates**
-  Worked with SQL, Pentaho Data Integration, Tableau, and Power BI for data transformation, integration, and visualization.
+* **Data Analyst Intern — Kementerian Keuangan**
+* **IT Helpdesk Support — PT. Surya Citra Media Tbk**
+* **Data Analyst & BI — Celerates**
+* **Practicum Assistant — Universitas Pancasila**
 
-* 👨‍🏫 **Database & Web Design Practicum Assistant – Universitas Pancasila**
-  Assisted students in learning databases, MySQL, HTML, CSS, Bootstrap, and JavaScript.
+### 🔗 Connect with Me
 
-## 🛠️ Tech Stack
-
-**Programming**
-
-* C++
-* Python
-* SQL
-
-**Web Development**
-
-* HTML
-* CSS
-* JavaScript
-* PHP
-
-**Database**
-
-* PostgreSQL
-* MySQL/MariaDB
-* DBeaver
-
-**Data & Business Intelligence**
-
-* Tableau
-* Power BI
-* Pentaho Data Integration
-
-**Tools**
-
-* Docker
-* n8n
-* Figma
-
-## 📊 Areas of Interest
-
-* Data Analytics
-* Data Science
-* Business Intelligence
-* Software Development
-* Web Development
-* Database Management
-
-## 🎓 Education
-
-**Bachelor of Informatics Engineering**
-Universitas Pancasila — 2021–Present
-GPA: **3.61 / 4.00**
-
-## 📫 Let's Connect
-
-* 💼 LinkedIn: [linkedin.com/in/adilrhmnd](https://www.linkedin.com/in/adilrhmnd)
-* 💻 GitHub: [github.com/Rahmandadil](https://github.com/Rahmandadil)
-* 📧 Email: [adilrahmanda@gmail.com](mailto:adilrahmanda@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/adilrhmnd) · [GitHub](https://github.com/Rahmandadil)
